@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karak &amp; Crumbs · Dubai Marina café</title>
+<meta name="description" content="Slow-brewed karak chai, Emirati breakfast and pistachio kunafa cake on Marina Walk, Dubai Marina.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23d98e04'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%23fff' font-family='Georgia'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--brown:#4a2e1a;--saffron:#d98e04;--cream:#fbf3e4;--sand:#f1e2c6;--ink:#2b1d12;--muted:#7a6552}
+  *{box-sizing:border-box;margin:0}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;background:rgba(251,243,228,.92);backdrop-filter:blur(8px);z-index:5;border-bottom:1px solid var(--sand)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:1.45rem;color:var(--brown);text-decoration:none}
+  .logo span{color:var(--saffron)}
+  nav ul{display:flex;gap:28px;list-style:none;padding:0;font-weight:500}
+  nav ul a{text-decoration:none}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:72px 0 80px}
+  .eyebrow{display:inline-block;background:var(--sand);color:var(--brown);font-weight:600;font-size:.85rem;padding:6px 12px;border-radius:99px;margin-bottom:18px}
+  h1{font-family:Fraunces,Georgia,serif;font-size:clamp(2.4rem,5vw,4rem);line-height:1.05;color:var(--brown);margin-bottom:18px}
+  h1 em{font-style:normal;color:var(--saffron)}
+  .lead{font-size:1.15rem;color:var(--muted);max-width:34ch;margin-bottom:28px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{padding:13px 22px;border-radius:12px;font-weight:600;text-decoration:none;border:2px solid var(--brown)}
+  .btn.main{background:var(--brown);color:var(--cream)}
+  .cup{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 45%,#c98a4a 0 30%,#8a5a32 31% 36%,#fff7ea 37% 52%,var(--sand) 53%);position:relative;box-shadow:0 30px 60px -30px rgba(74,46,26,.5)}
+  .cup::after{content:"";position:absolute;inset:38% 34%;border-radius:50%;background:radial-gradient(circle,#f3d9b0 0 25%,transparent 26%),radial-gradient(circle at 60% 40%,#e9c48f 0 12%,transparent 13%)}
+  .badge{position:absolute;right:4%;bottom:10%;background:var(--saffron);color:#fff;font-family:Fraunces,serif;font-weight:700;padding:14px 18px;border-radius:16px;transform:rotate(-6deg)}
+  section{padding:72px 0}
+  h2{font-family:Fraunces,Georgia,serif;font-size:2.2rem;color:var(--brown);margin-bottom:28px}
+  .menu{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:#fff;border:1px solid var(--sand);border-radius:18px;padding:22px}
+  .card h3{font-size:1.05rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.93rem}
+  .price{float:right;font-weight:600;color:var(--saffron)}
+  .band{background:var(--brown);color:var(--cream)}
+  .band h2{color:var(--cream)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .rows div{display:flex;justify-content:space-between;border-bottom:1px solid rgba(251,243,228,.2);padding:12px 0}
+  .note{margin-top:14px;opacity:.8;font-size:.92rem}
+  .pdf{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#fff;border:1px dashed var(--saffron);border-radius:18px;padding:22px 26px}
+  footer{padding:36px 0 60px;color:var(--muted);font-size:.88rem}
+  @media(max-width:820px){.hero,.grid2{grid-template-columns:1fr}.menu{grid-template-columns:1fr}nav ul{display:none}.cup{max-width:320px;margin:0 auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#">Karak <span>&amp;</span> Crumbs</a>
+  <ul><li><a href="#menu">Menu</a></li><li><a href="#hours">Hours</a></li><li><a href="#delivery">Delivery</a></li><li><a href="#catering">Catering</a></li></ul>
+</nav></div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <span class="eyebrow">Marina Walk · Dubai Marina</span>
+      <h1>Slow-brewed <em>karak</em>, the old Emirati way.</h1>
+      <p class="lead">Cardamom, saffron and patience. Plus Emirati breakfast and the pistachio kunafa cake people cross the Marina for.</p>
+      <div class="btns"><a class="btn main" href="#menu">See the menu</a><a class="btn" href="#delivery">Order delivery</a></div>
+    </div>
+    <div class="cup" role="img" aria-label="A cup of karak chai seen from above"><span class="badge">Karak · AED 9</span></div>
+  </div>
+</main>
+
+<section id="menu"><div class="wrap">
+  <h2>Guest favourites</h2>
+  <div class="menu">
+    <div class="card"><h3>Karak chai <span class="price">AED 9</span></h3><p>Black tea, cardamom, saffron, evaporated milk.</p></div>
+    <div class="card"><h3>Zafran latte <span class="price">AED 22</span></h3><p>Espresso with saffron milk.</p></div>
+    <div class="card"><h3>Emirati breakfast <span class="price">AED 38</span></h3><p>Balaleet and eggs, until noon.</p></div>
+    <div class="card"><h3>Pistachio kunafa cake <span class="price">AED 28</span></h3><p>Our signature slice.</p></div>
+    <div class="card"><h3>Saffron milk cake <span class="price">AED 26</span></h3><p>Soft, light, not too sweet.</p></div>
+    <div class="card"><h3>Luqaimat <span class="price">AED 15</span></h3><p>Six dumplings with date syrup.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="hours"><div class="wrap grid2">
+  <div>
+    <h2>Opening hours</h2>
+    <div class="rows">
+      <div><span>Saturday to Thursday</span><span>7 am – 11 pm</span></div>
+      <div><span>Friday</span><span>8 am – midnight</span></div>
+      <div><span>Public holidays</span><span>8 am – 11 pm</span></div>
+    </div>
+  </div>
+  <div id="delivery">
+    <h2>Delivery</h2>
+    <div class="rows">
+      <div><span>Dubai Marina</span><span>Free</span></div>
+      <div><span>JBR</span><span>AED 5</span></div>
+      <div><span>JLT</span><span>AED 7</span></div>
+      <div><span>Bluewaters · Internet City · Media City</span><span>AED 10</span></div>
+    </div>
+    <p class="note">Minimum order AED 40, 10 am – 10 pm.</p>
+  </div>
+</div></section>
+
+<section id="catering"><div class="wrap">
+  <h2>Office catering</h2>
+  <div class="pdf">
+    <p>Boxes for 10 to 80 people, ordered 48 hours ahead. Questions about allergies, Ramadan hours or parking? <strong>Ask our assistant</strong> in the corner: it answers from our café guide, in your language.</p>
+    <a class="btn main" href="#menu">Menu</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Karak &amp; Crumbs is a fictional café made for a software demo. Names, prices and details are invented.</div></footer>
+
+<!-- Plugsy: the one-line script tag goes here -->
+</body>
+</html>
